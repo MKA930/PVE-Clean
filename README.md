@@ -574,3 +574,7 @@ sudo wipefs -a /dev/sdX
 ---
 
 📌 **建议**：将此文档与 `pve-clean.sh` 一同放入 U 盘，便于现场维护。
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
